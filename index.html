@@ -30,6 +30,7 @@ a{color:inherit}
 .mini:hover{transform:rotate(-8deg) scale(1.08)}
 .spacer{flex:1}
 .pill{height:36px;min-width:36px;padding:0 .8rem;border:1px solid var(--line);border-radius:99px;display:inline-flex;align-items:center;justify-content:center;gap:.4rem;font-weight:700;font-size:.85rem;transition:background .25s,border-color .25s,transform .2s}
+.pill{text-decoration:none}
 .pill:hover{border-color:var(--acc);transform:translateY(-1px)}
 .pill.wa{background:var(--red);border-color:var(--red);color:#fff}
 .pill svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -205,6 +206,8 @@ html[dir=rtl] .row{--tx:-12px}
 .links{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin:1.3rem 0}
 .links .pill{height:42px;padding:0 1.1rem}
 .foot .pat{margin-top:1.6rem}
+.links .pill.wa{background:none;border-color:var(--line);color:var(--ink)}
+.links .pill:hover,.links .pill:active,.links .pill:focus-visible{background:var(--red);border-color:var(--red);color:#fff}
 </style>
 <footer class="foot">
   <span class="mini" role="img" aria-label="Dopino"></span>
